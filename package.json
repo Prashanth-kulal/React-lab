@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "lab4",
+=======
+  "name": "lab1",
+>>>>>>> a223d244b446e65b01eb4005f4ed48fd6ab1c577
   "private": true,
   "version": "0.0.0",
   "type": "module",
